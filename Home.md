@@ -47,9 +47,35 @@ El poder del aprendizaje automático en el modelado de datos se refleja en:
 
 El aprendizaje automático es una herramienta poderosa para extraer valor de los datos y crear modelos que proporcionan una perspectiva accionable para diversas aplicaciones en el campo de los negocios, ciencia, salud y otros.
 
+
+## Cómo Pueden Ayudar los Chatbots de IA en Tareas Generales de Ciencia de Datos, Análisis y Modelado de Datos
+
+Los [chatbots](https://en.wikipedia.org/wiki/Chatbot) de [IA generativa](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) están transformando la forma en que los científicos de datos trabajan. Aquí algunas formas en que pueden ayudar:
+
+### Asistencia en Tareas Generales de Ciencia de Datos
+
+* Acceso rápido a información: Pueden proporcionar definiciones, explicaciones de conceptos estadísticos y de programación, y resúmenes de artículos científicos relevantes.
+* Automatización de tareas rutinarias: Pueden ayudar en tareas como la limpieza de datos, la transformación de datos y la generación de informes básicos.
+* Sugerencias de código: Pueden ofrecer fragmentos de código para diferentes tareas, como visualización, preprocesamiento de datos y entrenamiento de modelos.
+
+### Soporte en Análisis de Datos
+
+* Exploración de datos asistida: Pueden ayudar a identificar patrones, anomalías y tendencias en los datos mediante el uso de técnicas estadísticas básicas.
+* Visualización de datos: Pueden sugerir tipos de gráficos adecuados para diferentes tipos de datos y ayudar en la creación de visualizaciones.
+* Interpretación de resultados: Pueden explicar los resultados de los análisis estadísticos en términos sencillos.
+
+## Apoyo en Modelado de Datos
+
+* Selección de modelos: Pueden recomendar modelos adecuados basados en los datos y el problema a resolver.
+* Ajuste de hiperparámetros: Pueden ayudar a optimizar los parámetros de los modelos mediante técnicas de búsqueda de hiperparámetros.
+* Evaluación de modelos: Pueden calcular métricas de evaluación y ayudar a comparar diferentes modelos.
+* Depuración de modelos: Pueden identificar posibles errores en el código y sugerir soluciones.
+
+Los chatbots de IA pueden actuar como asistentes virtuales para científicos de datos, aumentando su productividad y eficiencia al automatizar tareas rutinarias, proporcionar conocimientos expertos y acelerar el proceso de descubrimiento de información a partir de los datos.
+
 ***
 
-Temas principales:
+## Temas principales
 
 * Introducción al entorno de programación [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) 
 * Introducción al [lenguaje de programación Python](https://en.wikipedia.org/wiki/Python_(programming_language))
@@ -59,7 +85,6 @@ Temas principales:
 * Formulación de hipótesis y respondiendo a las preguntas sobre los datos
 * Introducción al Aprendizaje Automático con ayuda de [Scikit-Learn](https://scikit-learn.org/stable/)
 * Modelos de [Aprendizaje Automático Supervisado](https://en.wikipedia.org/wiki/Supervised_learning) de [clasificación](https://en.wikipedia.org/wiki/Statistical_classification) y [regresión](https://en.wikipedia.org/wiki/Regression_analysis)
-* 
 * El proceso de [entrenar, validar y probar](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets) un modelo para realizar predicciones
 * Métodos de [reducción de las dimensiones](https://en.wikipedia.org/wiki/Dimensionality_reduction) en un análisis de datos.
 * [Métricas](https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics) para medir la [precisión](https://en.wikipedia.org/wiki/Precision_and_recall) de un modelo.
