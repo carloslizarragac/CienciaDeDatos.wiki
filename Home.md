@@ -6,11 +6,11 @@
 
 ## La Ciencia de Datos y el Poder del Aprendizaje Automático en Modelación de Datos
 
-La Ciencia de Datos es la disciplina que utiliza procesos científicos, algoritmos y sistemas estadísticos para extraer conocimiento y una perspectiva de datos estructurados o no estructurados. En esencia, convierte datos en información valiosa para la toma de decisiones.
+La [Ciencia de Datos](https://en.wikipedia.org/wiki/Data_science) es la disciplina que utiliza procesos científicos, algoritmos y sistemas estadísticos para extraer información y generar conocimiento de [datos estructurados](https://en.wikipedia.org/wiki/Structured_data_analysis_(statistics)) o no estructurados (texto). En esencia, convierte datos en información valiosa para la toma de decisiones.
 
 ## ¿Por qué Python es el Lenguaje Preferido para Científicos de Datos?
 
-Python se ha convertido en el lenguaje de elección para muchos científicos de datos debido a varias razones clave:
+[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) se ha convertido en el lenguaje de elección para muchos científicos de datos debido a varias razones clave:
 
 * Facilidad de Aprendizaje: Python tiene una sintaxis clara y concisa, lo que lo hace fácil de aprender incluso para aquellos sin una fuerte formación en programación.
 * Versatilidad: Python puede ser utilizado para una amplia gama de tareas, desde la limpieza y exploración de datos hasta el desarrollo de modelos complejos de aprendizaje automático.
@@ -23,25 +23,25 @@ Python combina facilidad de uso, potencia computacional y una amplia comunidad d
 
 ## Propósito Principal del Análisis Exploratorio de Datos
 
-El objetivo principal del Análisis Exploratorio de Datos (EDA) es comprender la estructura de los datos y descubrir patrones, anomalías y tendencias.
+El objetivo principal del [Análisis Exploratorio de Datos (EDA)](https://en.wikipedia.org/wiki/Exploratory_data_analysis) es comprender la estructura de los datos y descubrir patrones, anomalías y tendencias.
 
 En otras palabras, EDA es como una exploración inicial de los datos para familiarizarse con ellos antes de realizar análisis más profundos o construir modelos. Ayuda a:
 
-* Identificar errores y inconsistencias: Detectar valores atípicos o datos incorrectos que puedan afectar los resultados posteriores.
-* Descubrir patrones y relaciones: Encontrar conexiones entre variables que podrían ser relevantes para el análisis.
-* Generar hipótesis: Formar preguntas de investigación basadas en los hallazgos iniciales.
-* Seleccionar técnicas estadísticas adecuadas: Decidir qué métodos estadísticos son más apropiados para analizar los datos.
+* Identificar errores y inconsistencias: Detectar [valores atípicos](https://en.wikipedia.org/wiki/Outlier) o datos incorrectos que puedan afectar los resultados posteriores.
+* [Descubrir patrones](https://en.wikipedia.org/wiki/Pattern_recognition) y relaciones: Encontrar conexiones entre variables que podrían ser relevantes para el análisis.
+* Generar [hipótesis](https://en.wikipedia.org/wiki/Hypothesis): Formar preguntas de investigación basadas en los hallazgos iniciales.
+* Seleccionar [técnicas estadísticas](https://en.wikipedia.org/wiki/Statistics) adecuadas: Decidir qué métodos estadísticos son más apropiados para analizar los datos.
 
 El EDA es una etapa crucial en cualquier análisis de datos, ya que proporciona una base sólida para las etapas posteriores y ayuda a evitar conclusiones erróneas.
 
 ## Aprendizaje Automático
 
-El aprendizaje automático es una rama de la inteligencia artificial que permite a las computadoras aprender de los datos sin ser programadas explícitamente. En el contexto de modelado de datos, el aprendizaje automático potencia la creación de modelos predictivos y descriptivos que pueden identificar patrones, tendencias y relaciones complejas en los datos.
+El [aprendizaje automático](https://en.wikipedia.org/wiki/Machine_learning) es una rama de la [inteligencia artificial](https://en.wikipedia.org/wiki/Artificial_intelligence) que permite a las computadoras aprender de los datos sin ser programadas explícitamente. En el contexto de modelado de datos, el aprendizaje automático potencia la creación de [modelos predictivos](https://en.wikipedia.org/wiki/Predictive_modelling) y [descriptivos](https://en.wikipedia.org/wiki/Descriptive_statistics) que pueden identificar patrones, tendencias y relaciones complejas en los datos.
 
 El poder del aprendizaje automático en el modelado de datos se refleja en:
 
-* Automatización: Los algoritmos de aprendizaje automático pueden analizar grandes conjuntos de datos de forma rápida y eficiente, liberando tiempo para los analistas y científicos de datos.
-* Precisión: Los modelos creados con aprendizaje automático pueden lograr niveles de precisión muy altos, superando incluso a los modelos estadísticos tradicionales.
+* Automatización: Los [algoritmos de aprendizaje automático](https://en.wikipedia.org/wiki/Machine_learning#Models) pueden analizar grandes conjuntos de datos de forma rápida y eficiente, liberando tiempo para los analistas y científicos de datos.
+* Precisión: Los modelos creados con aprendizaje automático pueden lograr niveles de [precisión muy altos](https://en.wikipedia.org/wiki/Precision_and_recall), superando incluso a los [modelos estadísticos tradicionales](https://en.wikipedia.org/wiki/Statistical_model).
 * Adaptabilidad: Los modelos de aprendizaje automático pueden aprender y adaptarse a nuevos datos, lo que los hace más resistentes a los cambios en el entorno.
 * Descubrimiento de patrones complejos: El aprendizaje automático puede identificar patrones y relaciones ocultas en los datos que serían difíciles o imposibles de encontrar con métodos tradicionales.
 
@@ -51,16 +51,28 @@ El aprendizaje automático es una herramienta poderosa para extraer valor de los
 
 Temas principales:
 
-* Introducción al entorno de programación Jupyter Notebooks 
-* Introducción al lenguaje de programación Python
-* Principales bibliotecas de Python: Numpy, SciPy, Pandas, Matplotlib, Seaborn y Scikit-Learn
-* Bibliotecas de Python para la visualización de datos (Matplotlib y Seaborn)
-* La biblioteca Pandas y algunas herramientas para el Análisis Exploratorio de Datos automático
+* Introducción al entorno de programación [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) 
+* Introducción al [lenguaje de programación Python](https://en.wikipedia.org/wiki/Python_(programming_language))
+* Principales bibliotecas de Python: [Numpy](https://en.wikipedia.org/wiki/NumPy), [SciPy](https://en.wikipedia.org/wiki/SciPy), [Pandas](https://en.wikipedia.org/wiki/Pandas_(software)), [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib), [Seaborn](https://seaborn.pydata.org/) y [Scikit-Learn](https://en.wikipedia.org/wiki/Scikit-learn)
+* Bibliotecas de Python para la visualización de datos ([Matplotlib](https://matplotlib.org/) y [Seaborn](https://seaborn.pydata.org/))
+* La biblioteca [Pandas](https://pandas.pydata.org/) y algunas herramientas para el [Análisis Exploratorio de Datos](https://en.wikipedia.org/wiki/Exploratory_data_analysis) automático
 * Formulación de hipótesis y respondiendo a las preguntas sobre los datos
-* Introducción al Aprendizaje Automático con ayuda de Scikit-Learn
-* Modelos de Aprendizaje Automático de clasificación y regresión
-* El proceso de entrenar un modelo para realizar predicciones
-* Las métricas de rendimiento de un modelo
+* Introducción al Aprendizaje Automático con ayuda de [Scikit-Learn](https://scikit-learn.org/stable/)
+* Modelos de [Aprendizaje Automático Supervisado](https://en.wikipedia.org/wiki/Supervised_learning) de [clasificación](https://en.wikipedia.org/wiki/Statistical_classification) y [regresión](https://en.wikipedia.org/wiki/Regression_analysis)
+* 
+* El proceso de [entrenar, validar y probar](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets) un modelo para realizar predicciones
+* Métodos de [reducción de las dimensiones](https://en.wikipedia.org/wiki/Dimensionality_reduction) en un análisis de datos.
+* [Métricas](https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics) para medir la [precisión](https://en.wikipedia.org/wiki/Precision_and_recall) de un modelo.
+
+***
+
+## Referencias 
+
+* [Introducción a la Ciencia de Datos](https://github.com/clizarraga-UAD7/Workshops/wiki)
+* [Introducción al Aprendizaje Automático Clásico](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
+* [Introducción a la Ingeniería de Entradas (Prompt Engineering)](https://ua-data7.github.io/introllms/chatgpt_prompts/)
+* [Panorama de Herramientas de la Inteligencia Artificial](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
+* [Recursos de Aprendizaje sobre Ciencia de Datos](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 
