@@ -6,7 +6,7 @@
 
 ## La Ciencia de Datos y el Poder del Aprendizaje Automático en Modelación de Datos
 
-La [Ciencia de Datos](https://en.wikipedia.org/wiki/Data_science) es la disciplina que utiliza procesos científicos, algoritmos y sistemas estadísticos para extraer información y generar conocimiento de [datos estructurados](https://en.wikipedia.org/wiki/Structured_data_analysis_(statistics)) o no estructurados (texto). En esencia, convierte datos en información valiosa para la toma de decisiones.
+La [Ciencia de Datos](https://en.wikipedia.org/wiki/Data_science) es la disciplina que utiliza procesos científicos, algoritmos y [sistemas estadísticos](https://en.wikipedia.org/wiki/Statistics) para extraer información y generar conocimiento de [datos estructurados](https://en.wikipedia.org/wiki/Structured_data_analysis_(statistics)) o no estructurados (texto). En esencia, convierte datos en información valiosa para la toma de decisiones.
 
 ## ¿Por qué Python es el Lenguaje Preferido para Científicos de Datos?
 
@@ -14,25 +14,25 @@ La [Ciencia de Datos](https://en.wikipedia.org/wiki/Data_science) es la discipli
 
 * Facilidad de Aprendizaje: Python tiene una sintaxis clara y concisa, lo que lo hace fácil de aprender incluso para aquellos sin una fuerte formación en programación.
 * Versatilidad: Python puede ser utilizado para una amplia gama de tareas, desde la limpieza y exploración de datos hasta el desarrollo de modelos complejos de aprendizaje automático.
-* Amplia Biblioteca de Herramientas: Python cuenta con una rica colección de bibliotecas como NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow y Pytorch, que ofrecen funcionalidades poderosas para el análisis y modelado de datos.
-* Comunidad Activa: Una gran comunidad de usuarios y desarrolladores contribuye al crecimiento y desarrollo continuo del ecosistema de Python, proporcionando soporte y recursos valiosos.
-* Open Source: Python es de código abierto, lo que significa que es gratuito y accesible para todos.
+* Amplia Biblioteca de Herramientas: Python cuenta con una rica colección de bibliotecas como NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, Pytorch, y otras, que ofrecen funcionalidades poderosas para el análisis y modelado de datos.
+* Comunidad Activa: Una gran [comunidad de usuarios y desarrolladores](https://www.python.org/) contribuye al crecimiento y desarrollo continuo del ecosistema de Python, proporcionando soporte y recursos valiosos.
+* Open Source: Python es de [código abierto](https://en.wikipedia.org/wiki/Open-source_software), lo que significa que es gratuito y accesible para todos.
 * Integración con Otros Herramientas: Python se integra fácilmente con otras herramientas y lenguajes, lo que lo hace flexible para trabajar en diferentes entornos.
 
 Python combina facilidad de uso, potencia computacional y una amplia comunidad de usuarios, lo que lo convierte en la elección ideal para la mayoría de los científicos de datos.
 
 ## Propósito Principal del Análisis Exploratorio de Datos
 
-El objetivo principal del [Análisis Exploratorio de Datos (EDA)](https://en.wikipedia.org/wiki/Exploratory_data_analysis) es comprender la estructura de los datos y descubrir patrones, anomalías y tendencias.
+El objetivo principal del [Análisis Exploratorio de Datos (_EDA_)](https://en.wikipedia.org/wiki/Exploratory_data_analysis) es comprender la estructura de los datos y descubrir patrones, anomalías y tendencias.
 
-En otras palabras, EDA es como una exploración inicial de los datos para familiarizarse con ellos antes de realizar análisis más profundos o construir modelos. Ayuda a:
+En otras palabras, _EDA_ es como una exploración inicial de los datos para familiarizarse con ellos antes de realizar análisis más profundos o construir modelos. Ayuda a:
 
 * Identificar errores y inconsistencias: Detectar [valores atípicos](https://en.wikipedia.org/wiki/Outlier) o datos incorrectos que puedan afectar los resultados posteriores.
 * [Descubrir patrones](https://en.wikipedia.org/wiki/Pattern_recognition) y relaciones: Encontrar conexiones entre variables que podrían ser relevantes para el análisis.
 * Generar [hipótesis](https://en.wikipedia.org/wiki/Hypothesis): Formar preguntas de investigación basadas en los hallazgos iniciales.
 * Seleccionar [técnicas estadísticas](https://en.wikipedia.org/wiki/Statistics) adecuadas: Decidir qué métodos estadísticos son más apropiados para analizar los datos.
 
-El EDA es una etapa crucial en cualquier análisis de datos, ya que proporciona una base sólida para las etapas posteriores y ayuda a evitar conclusiones erróneas.
+El _EDA_ es una etapa crucial en cualquier análisis de datos, ya que proporciona una base sólida para las etapas posteriores y ayuda a evitar conclusiones erróneas.
 
 ## Aprendizaje Automático
 
@@ -50,21 +50,23 @@ El aprendizaje automático es una herramienta poderosa para extraer valor de los
 
 ## Cómo Pueden Ayudar los Chatbots de IA en Tareas Generales de Ciencia de Datos, Análisis y Modelado de Datos
 
-Los [chatbots](https://en.wikipedia.org/wiki/Chatbot) de [IA generativa](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) están transformando la forma en que los científicos de datos trabajan. Aquí algunas formas en que pueden ayudar:
+Los [chatbots](https://en.wikipedia.org/wiki/Chatbot) de [IA generativa](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) están transformando la forma en que los científicos de datos trabajan. Entre los chatbots más comunes se encuentran: [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) (OpenAI), [Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)) (Google), [Claude](https://en.wikipedia.org/wiki/Claude_(language_model)) (Anthropic), [Llama](https://en.wikipedia.org/wiki/Llama_(language_model)) (Meta), [Mistral](https://en.wikipedia.org/wiki/Mistral_AI) (MistralAI), y otros. 
 
-### Asistencia en Tareas Generales de Ciencia de Datos
+Aquí algunas formas en que éstos pueden ayudar:
+
+**Asistencia en Tareas Generales de Ciencia de Datos**
 
 * Acceso rápido a información: Pueden proporcionar definiciones, explicaciones de conceptos estadísticos y de programación, y resúmenes de artículos científicos relevantes.
 * Automatización de tareas rutinarias: Pueden ayudar en tareas como la limpieza de datos, la transformación de datos y la generación de informes básicos.
 * Sugerencias de código: Pueden ofrecer fragmentos de código para diferentes tareas, como visualización, preprocesamiento de datos y entrenamiento de modelos.
 
-### Soporte en Análisis de Datos
+**Soporte en Análisis de Datos**
 
 * Exploración de datos asistida: Pueden ayudar a identificar patrones, anomalías y tendencias en los datos mediante el uso de técnicas estadísticas básicas.
 * Visualización de datos: Pueden sugerir tipos de gráficos adecuados para diferentes tipos de datos y ayudar en la creación de visualizaciones.
 * Interpretación de resultados: Pueden explicar los resultados de los análisis estadísticos en términos sencillos.
 
-## Apoyo en Modelado de Datos
+**Apoyo en Modelado de Datos**
 
 * Selección de modelos: Pueden recomendar modelos adecuados basados en los datos y el problema a resolver.
 * Ajuste de hiperparámetros: Pueden ayudar a optimizar los parámetros de los modelos mediante técnicas de búsqueda de hiperparámetros.
@@ -75,8 +77,9 @@ Los chatbots de IA pueden actuar como asistentes virtuales para científicos de 
 
 ***
 
-## Temas principales
+## Temas principales a tratar en este taller
 
+* Introducción a [repositorios en Github](https://en.wikipedia.org/wiki/GitHub) y al lenguaje de marcado ([Markdown](https://en.wikipedia.org/wiki/Markdown))
 * Introducción al entorno de programación [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) 
 * Introducción al [lenguaje de programación Python](https://en.wikipedia.org/wiki/Python_(programming_language))
 * Principales bibliotecas de Python: [Numpy](https://en.wikipedia.org/wiki/NumPy), [SciPy](https://en.wikipedia.org/wiki/SciPy), [Pandas](https://en.wikipedia.org/wiki/Pandas_(software)), [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib), [Seaborn](https://seaborn.pydata.org/) y [Scikit-Learn](https://en.wikipedia.org/wiki/Scikit-learn)
@@ -88,6 +91,25 @@ Los chatbots de IA pueden actuar como asistentes virtuales para científicos de 
 * El proceso de [entrenar, validar y probar](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets) un modelo para realizar predicciones
 * Métodos de [reducción de las dimensiones](https://en.wikipedia.org/wiki/Dimensionality_reduction) en un análisis de datos.
 * [Métricas](https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics) para medir la [precisión](https://en.wikipedia.org/wiki/Precision_and_recall) de un modelo.
+
+***
+
+## Mecánica del taller
+
+**Instructores:** Dr. Carlos Lizárraga Celaya, Dr. Erik Huesca Morales.
+
+**Duración:** 10 semanas
+
+**Modalidad:** Virtual
+
+**Estrategias didácticas:** Aprendizaje basado en proyectos, aprendizaje situado, aprendizaje activo.
+
+**Dinámica:** El taller consta de 10 Actividades (una por semana), donde los instructores y participantes interactúan durante sesión virtual (Zoom) y complementado por las herramientas de comunicación asíncrona grupal basadas en las TIC. 
+
+Cada Actividad es descrita por sus objetivos de aprendizaje, herramientas de software a utilizar y el producto a entregar. Los participantes subirán sus productos a una plataforma de software (repositorio en Github), destinada para alojar documentación y código relacionado con el taller.   
+
+
+
 
 ***
 
